@@ -1,0 +1,356 @@
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: "Nunito Sans", system-ui, sans-serif;
+    line-height: 1.6;
+    color: #1d2a22;
+    background: #eef2ec;
+}
+
+h1, h2, h3 {
+    font-family: "Bricolage Grotesque", sans-serif;
+    color: #1f3d2e;
+}
+
+a { color: #2f5d46; }
+a:hover { color: #1f3d2e; }
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.conteneur {
+    max-width: 70rem;
+    margin: auto;
+    padding: 0 2rem;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 5rem;
+    padding: 0 2rem;
+    background: white;
+}
+
+header p { font-size: 1.25rem; font-weight: 800; }
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    list-style: none;
+    padding: 0;
+}
+
+nav a {
+    display: inline-block;
+    padding: 0.5rem 0.75rem;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a[aria-current="page"] { border-bottom: 3px solid #e0a82e; }
+
+.hero {
+    display: grid;
+    grid-template-columns: 7fr 6fr;
+    min-height: 27.5rem;
+    background: #1f3d2e;
+    color: white;
+}
+
+.hero-texte {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 3rem;
+    min-width: 0;
+}
+
+.hero-texte > p:first-child {
+    color: #e0a82e;
+    font-size: 0.875rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 3rem;
+    line-height: 1.1;
+    max-width: 15ch;
+    margin: 1rem 0;
+}
+
+.hero-texte > p { max-width: 38ch; }
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.actions-hero {
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.bouton {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.hero a.bouton--principal {
+    background: #e0a82e;
+    color: #1f3d2e;
+    border: 2px solid #e0a82e;
+}
+
+.hero a.bouton--secondaire {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.histoire-horaires {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 3.5rem;
+    max-width: 70rem;
+    margin: auto;
+    padding: 4rem 2rem;
+}
+
+.carte-horaires {
+    background: white;
+    padding: 1.5rem;
+    border: 1px solid #d9e1d9;
+    border-radius: 12px;
+}
+
+.carte-horaires h2 { margin-top: 0; }
+.carte-horaires ul { list-style: none; padding: 0; }
+.carte-horaires li { display: flex; justify-content: space-between; gap: 1rem; }
+
+.carte {
+    background: white;
+    padding: 3rem max(2rem, calc((100% - 66rem) / 2));
+}
+
+table { width: 100%; border-collapse: collapse; }
+caption { text-align: left; margin-bottom: 1rem; }
+th, td { border: 1px solid #d9e1d9; padding: 0.75rem; text-align: left; }
+thead { background: #e1ebe1; }
+th:last-child, td:last-child { text-align: right; }
+
+.grille-galerie {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+}
+
+.grille-galerie img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.reservation { background: white; padding: 4rem 2rem; }
+
+.reservation > h2,
+.reservation > p,
+.formulaire {
+    max-width: 42rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.formulaire { display: flex; flex-direction: column; gap: 1rem; }
+.formulaire label { display: block; font-weight: 700; }
+
+.formulaire input,
+.formulaire select,
+.formulaire textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #aab8ae;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.ligne-formulaire { display: flex; gap: 1rem; }
+.champ { flex: 1; min-width: 0; }
+
+.bouton--vert {
+    background: #2f5d46;
+    color: white;
+    padding: 0.85rem 1.5rem;
+    border: none;
+    border-radius: 999px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+footer { background: #1f3d2e; color: white; padding-top: 3rem; }
+footer h2 { color: #e0a82e; font-size: 1.25rem; }
+footer a { color: white; }
+footer a:hover { color: #e0a82e; }
+
+.footer-grille {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(min(100%, 14rem), 1fr)
+    );
+    gap: 2rem;
+    max-width: 70rem;
+    margin: auto;
+    padding: 0 2rem 3rem;
+}
+
+.footer-grille img { width: 100%; border-radius: 12px; }
+.footer-grille ul { list-style: none; padding: 0; }
+
+.footer-bas {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    max-width: 70rem;
+    margin: auto;
+    padding: 1rem 2rem;
+    border-top: 1px solid #668374;
+}
+
+.footer-liens { display: flex; gap: 1rem; }
+
+.lien-evitement {
+    position: absolute;
+    top: -100px;
+    left: 0;
+    padding: 1rem;
+    background: white;
+    z-index: 1000;
+}
+
+.lien-evitement:focus { top: 0; }
+ /* Version mobile */
+@media (max-width: 767px) {
+
+    header {
+        flex-direction: column;
+        padding: 1rem;
+        gap: 1rem;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav ul {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.5rem;
+    }
+
+    nav a {
+        text-align: center;
+        background: #e1ebe1;
+        border-radius: 8px;
+    }
+
+    .hero {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .hero-texte {
+        padding: 2rem;
+    }
+
+    .hero h1 {
+        font-size: 2.25rem;
+        line-height: 1.2;
+    }
+
+    .hero img {
+        width: 100%;
+        height: 15rem;
+        object-fit: cover;
+    }
+
+    .actions-hero {
+        flex-direction: column;
+        width: 100%;
+        gap: 0.75rem;
+    }
+
+    .bouton {
+        width: 100%;
+        text-align: center;
+    }
+
+    .histoire-horaires {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 2rem 1rem;
+    }
+
+    .carte {
+        padding: 2rem 1rem;
+    }
+
+    .col-categorie {
+        display: none;
+    }
+
+    .grille-galerie {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.75rem;
+    }
+
+    .reservation {
+        padding: 2rem 1rem;
+    }
+
+    .ligne-formulaire {
+        flex-direction: column;
+    }
+
+    .formulaire {
+        width: 100%;
+    }
+
+    .bouton--vert {
+        width: 100%;
+    }
+    
+    .footer-grille {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 0 1rem 2rem;
+    }
+
+    .footer-bas {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Mirabelle</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#contenu" class="lien-evitement">Aller au contenu</a>
+    <header id="haut" class="conteneur">
+        <p>Café Mirabelle</p>
+        <nav aria-label="Navigation principale">
+            <ul>
+                <li><a href="index.html" aria-current="page">Accueil</a></li>
+                <li><a href="#carte">La carte</a></li>
+                <li><a href="#infos-pratiques">Infos pratiques</a></li>
+                <li><a href="#reservation">Réserver</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="contenu">
+
+    <section class="hero">
+        <div class="hero-texte">
+            <p>Café de quartier fait maison</p>
+            <h1>Un café, un gateau, et le temps de souffler.</h1>
+            <p>Pâtisseries du jour, boissons chaudes et petite restauration, tout au long de la semaine</p>
+        
+            <div class="actions-hero">
+                <a href="#reservation" class="bouton bouton--principale">Réserver une table</a>
+                <a href="#carte" class="bouton bouton--secondaire">Voir la carte</a>
+            </div>
+        </div>
+        <img src="../images/hero-salle-1200.jpg" alt="Salle du café avec des tables rondes en bois et suspension jaunes" 
+        width="1200" height="800">
+    </section>
+
+    <div class="histoire-horaires">
+        <section>
+            <h2>Notre histoire</h2>
+            <p>Le Café Mirabelle est né d'une envie simple : offrir un endroit chaleureux où l'on se retrouve entre voisins.</p>
+            <p>Nos gâteaux sont préparés chaque matin avec des produits de saison.</p>
+        </section>
+        
+        <aside class="carte-horaires">
+            <h2>Horaires</h2>
+
+            <ul>
+                <li>
+                    <span> Lundi - vendredi</span> 
+                    <span>8 h - 18 h</span>
+                </li>
+                <li>
+                    <span>Samedi</span>
+                    <span>9 h - 19 h</span>
+                </li>
+                <li>
+                    <span>Dimanche</span>
+                    <span>9 h - 13 h</span>
+                </li>
+            </ul>
+
+            <address>
+                12 rue de l'Exemple, 00000 Ville
+            </address>
+        </aside>
+    </div>
+    </section>
+
+    <section id="carte" class="carte">
+        <h2>La carte</h2>
+
+    <table>
+        <caption>Boissons et patisseries (exemple de prix)</caption>
+    <thead>
+        <tr>
+            <th scope="col">Produit</th>
+            <th scope="col">Catégorie</th>
+            <th scope="col">Prix</th>
+        </tr>
+    </thead>
+    <tbody>
+
+        <tr>
+            <td>Expresso</td>
+            <td>Boisson chaude</td>
+            <td>2,00 €</td>
+        </tr>
+
+        <tr>
+            <td>Chocolat chaud</td>
+            <td>Boisson chaude</td>
+            <td>3,50 €</td>
+        </tr>
+
+        <tr>
+            <td>Tarte à la mirabelle</td>
+            <td>Pâtisserie</td>
+            <td>4,50 €</td>
+        </tr>
+
+        <tr>
+            <td>Cookie maison</td>
+            <td>Pâtisserie</td>
+            <td>2,50 €</td>
+        </tr>
+    </tbody>
+    </table>
+    
+    </section>
+
+    <section>
+        <h2>Galerie</h2>
+
+        <ul class="grille-galerie">
+            <li>
+                <img src="../images/galerie-espresso-800.jpg" alt="Un espresso dans une tasse blanche sur une soucoupe">
+            </li>
+            <li>
+                <img src="../images/galerie-chocolat-800.jpg" alt="Un chocolat chaud dans une tasse jaune, avec de la chantilly et des guimauves">
+            </li>
+            <li>
+                <img src="../images/galerie-tarte-800.jpg" alt="Une tarte aux mirabelles dorées">
+            </li>
+            <li>
+                <img src="../images/galerie-cookies-800.jpg" alt="Des cookies aux pépites de chocolat accompagnés d'un verre de lait">
+            </li>
+            <li>
+                <img src="../images/galerie-comptoir-800.jpg" alt="Le comptoire du café avec une machine à espresso et des étagères">
+            </li>
+            <li>
+                <img src="../images/galerie-terrasse-800.jpg" alt="La terrasse du café avec deux chaises et une petite table ronde">
+            </li>
+        </ul>
+    </section>
+
+    <section id="reservation" class="reservation">
+        <h2>Réserver une table</h2>
+        <p>Les champs marqués d'une étoile (*) sont obligatoires.</p>
+        <form action="#" method="post" class="formulaire">
+        
+            <label for="nom">Nom *</label>
+            <input type="text" id="nom" name="nom" autocomplete="name" required>
+            
+            <label for="email">Adresse e-mail *</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+        
+            <div class="ligne-formulaire">
+                <div class="champ">
+                    <label for="date">Date *</label>
+                    <input type="date" id="date" name="date" autocomplete="date" required>
+                </div>
+            
+                <div class="champ">
+                    <label for="personnes">Nombres de personnes *</label>
+                    <select name="personnes" id="personnes" required>
+                        <option value="">Choisissez</option>
+                        <option value="2">2 personnes</option>
+                        <option value="4">4 personnes</option>
+                        <option value="6">6 personnes</option>
+                    </select>
+                </div>
+            </div>
+
+            <label for="message">Message</label>
+            <textarea name="message" id="message" rows="4"></textarea>
+            
+            <button type="submit" class="bouton--vert">Envoyer la demande</button>
+        </form>
+        
+    </section>
+    </main>
+
+    <footer>
+        <div class="footer-grille">
+            <div>
+                <p>Café Mirabelle</p>
+                <p>Café quartier, fait maison.</p>
+                <img src="../images/facade-800.jpg" alt="Façade du Café Mirabelle avec un auvent et blanc">
+            </div>
+
+            <div id="infos-pratiques">
+                <h2>Infos pratiques</h2>
+                <address>
+                    12 rue de l'Exemple, 00000 Ville
+                </address>
+
+                <p>Téléphone : <a href="tel:0000000000">00 00 00 00 00</a></p>
+
+                <P>E-mail : <a href="mailto:contact@example.com">contact@example.com</a></P>
+
+                <p>Accès : bus ligne 12, arrêt « Place du Parc ». Arceaux à vélo devant le café.</p>
+
+        </div>
+        <div>
+            <h2>Horaires</h2>
+            <ul>
+                <li>Lun - ven : 8 h - 18 h</li>
+                <li>Samedi : 9 h - 19 h</li>
+                <li>Dimanche : 9 h - 13 h</li>
+            </ul>
+        </div>
+        <div>
+            <h2>Nous trouver</h2>
+            <img src="../images/plan-800.jpg" alt="Plan du quartier indiquant le Café Mirabelle, la rue de l'Example et un arrêt de bus">
+        </div>
+        </div>
+        <div class="footer-bas">
+            <p>© 2026 Café Mirabelle</p>
+            <div class="footer-liens">
+                <a href="mentions-legales.html">Mentions-legales</a>
+                <a href="#haut">Retour en haut</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
